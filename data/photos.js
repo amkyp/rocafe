@@ -1,15 +1,14 @@
-/* Made by the photo preparation script: do not edit by hand.
+/* Made by the photo preparation script (tools/photos.py): do not edit by hand.
    Every photo is square, in these widths (px), as .avif and .webp: list photos all the same,
    card photos per photo. CLOSER: the photos whose list photo is cut closer to the item than
    its card photo. */
-export const THUMB_WIDTHS = [160];
-export const CLOSER = new Set(["ro-apple-paradise-1", "ro-calm-1", "ro-caramel-macchiato-1", "ro-chocolate-shake-1", "ro-cortado-1", "ro-dark-chocolate-1", "ro-double-chocolate-cookie-1", "ro-double-chocolate-cookie-2", "ro-hot-chocolate-1", "ro-latte-1", "ro-latte-2", "ro-new-york-cookie-1", "ro-nutella-shake-1", "ro-tea-baklava-1", "ro-tea-baklava-2"]);
+export const THUMB_WIDTHS = [160, 320];
+export const CLOSER = new Set(["ro-apple-cake-1", "ro-apple-paradise-1", "ro-apple-paradise-2", "ro-calm-1", "ro-caramel-macchiato-1", "ro-chocolate-cake-1", "ro-chocolate-shake-1", "ro-cortado-1", "ro-dark-chocolate-1", "ro-double-chocolate-cookie-1", "ro-double-chocolate-cookie-2", "ro-espresso-1", "ro-hot-chocolate-1", "ro-hot-lotus-1", "ro-hot-pistachio-1", "ro-iced-caramel-1", "ro-latte-1", "ro-latte-2", "ro-mango-smoothie-1", "ro-new-york-cookie-1", "ro-nutella-shake-1", "ro-saffron-honey-milk-tea-1", "ro-tea-baklava-1", "ro-tea-baklava-2", "ro-turkish-coffee-1", "ro-vanilla-shake-1"]);
 export const CARD_WIDTHS = {
   "aeropress_0": [480, 675],
   "affogato_1": [405],
   "affogato_2": [480, 675],
   "americano_2": [480, 675],
-  "applecake_1": [480, 675],
   "appletea_2": [480, 675],
   "baguette_1": [480, 675],
   "baguette_4": [480, 675],
@@ -21,12 +20,10 @@ export const CARD_WIDTHS = {
   "bottle_1": [480, 675],
   "brewedmug_0": [480, 675],
   "cappuccino_3": [480, 675],
-  "caramelmac_0": [480, 675],
   "carlatte_0": [480, 675],
   "chai_2": [480, 675],
   "chemex_1": [480, 675],
   "cherry_1": [480, 675],
-  "chocake_1": [480, 675],
   "chocroissant_0": [480, 675],
   "cinnmilk_1": [480, 675],
   "clever_0": [480, 675],
@@ -35,7 +32,6 @@ export const CARD_WIDTHS = {
   "croissant_2": [480, 675],
   "croissant_4": [480, 675],
   "crsandwich_0": [480, 675],
-  "espresso_1": [480, 675],
   "frapp_0": [480, 675],
   "frapp_1": [480, 675],
   "frapp_2": [480, 675],
@@ -60,7 +56,6 @@ export const CARD_WIDTHS = {
   "lemonade_1": [480, 675],
   "mango_1": [480, 675],
   "matcha_1": [480, 675],
-  "matcha_2": [480, 675],
   "mint_0": [480, 675],
   "mocha_2": [480, 675],
   "mojito_1": [480, 675],
@@ -73,24 +68,34 @@ export const CARD_WIDTHS = {
   "persiantea_0": [480, 675],
   "pistgelato_2": [480, 675],
   "pistshake_2": [480, 675],
+  "ro-apple-cake-1": [480, 720, 1080],
   "ro-apple-paradise-1": [480, 720, 1080],
+  "ro-apple-paradise-2": [480, 720, 1080],
   "ro-calm-1": [480, 720, 1080],
   "ro-caramel-macchiato-1": [480, 720, 1080],
+  "ro-chocolate-cake-1": [480, 720, 1080],
   "ro-chocolate-shake-1": [480, 720, 1080],
   "ro-cortado-1": [480, 720, 1080],
   "ro-dark-chocolate-1": [480, 720, 1080],
   "ro-double-chocolate-cookie-1": [480, 720, 1080],
   "ro-double-chocolate-cookie-2": [480, 720, 1080],
   "ro-double-chocolate-cookie-3": [480, 720, 1080],
+  "ro-espresso-1": [480, 720, 1080],
   "ro-hot-chocolate-1": [480, 720, 1080],
+  "ro-hot-lotus-1": [480, 720, 1080],
+  "ro-hot-pistachio-1": [480, 720, 1080],
+  "ro-iced-caramel-1": [480, 720, 1080],
   "ro-latte-1": [480, 720, 1080],
   "ro-latte-2": [480, 720, 1080],
+  "ro-mango-smoothie-1": [480, 720, 1080],
   "ro-new-york-cookie-1": [480, 720, 1080],
   "ro-nutella-shake-1": [480, 720, 1080],
+  "ro-saffron-honey-milk-tea-1": [480, 720, 1080],
   "ro-tea-baklava-1": [480, 720, 1080],
   "ro-tea-baklava-2": [480, 720, 1080],
+  "ro-turkish-coffee-1": [480, 720, 1080],
+  "ro-vanilla-shake-1": [480, 720, 1080],
   "rosetea_0": [480, 675],
-  "saffron_0": [480, 675],
   "shot_0": [480, 675],
   "spirulina_0": [480, 675],
   "strawlemon_1": [480, 675],
@@ -99,8 +104,6 @@ export const CARD_WIDTHS = {
   "syrup2_2": [480, 675],
   "tonic_1": [480, 675],
   "turkish_1": [480, 675],
-  "turkish_2": [480, 675],
   "turmeric_1": [480, 675],
-  "v60_1": [480, 675],
-  "vanilla_0": [480, 675]
+  "v60_1": [480, 675]
 };
