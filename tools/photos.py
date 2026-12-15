@@ -42,6 +42,11 @@ ORIGINALS = {
     "قهوه-ترک.jpeg": ("ro-turkish-coffee-1", (370, 740, 1100), None),
     "آیس-کارامل-ماکیاتو.jpeg": ("ro-iced-caramel-1", (300, 270, 1320), None),
     "شیک-وانیل.jpeg": ("ro-vanilla-shake-1", (440, 270, 1320), None),
+    "شیک-توت-فرنگی.jpeg": ("ro-strawberry-shake-1", (440, 270, 1320), None),
+    "شیک-بلوبری-مارشمالو.jpeg": ("ro-blueberry-marshmallow-shake-1", (440, 270, 1320), None),
+    "شیک-انبه.jpeg": ("ro-mango-shake-1", (440, 270, 1320), None),
+    "شیک-پسته.jpeg": ("ro-pistachio-shake-1", (440, 270, 1320), None),
+    "چای-کمر-باریک.jpeg": ("ro-persian-tea-glass-1", (320, 460, 1200), None),
     "هات-پسته.jpeg": ("ro-hot-pistachio-1", (310, 660, 1100), None),
 }
 

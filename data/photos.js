@@ -3,7 +3,7 @@
    card photos per photo. CLOSER: the photos whose list photo is cut closer to the item than
    its card photo. */
 export const THUMB_WIDTHS = [160, 320];
-export const CLOSER = new Set(["ro-apple-cake-1", "ro-apple-paradise-1", "ro-apple-paradise-2", "ro-calm-1", "ro-caramel-macchiato-1", "ro-chocolate-cake-1", "ro-chocolate-shake-1", "ro-cortado-1", "ro-dark-chocolate-1", "ro-double-chocolate-cookie-1", "ro-double-chocolate-cookie-2", "ro-espresso-1", "ro-hot-chocolate-1", "ro-hot-lotus-1", "ro-hot-pistachio-1", "ro-iced-caramel-1", "ro-latte-1", "ro-latte-2", "ro-mango-smoothie-1", "ro-new-york-cookie-1", "ro-nutella-shake-1", "ro-saffron-honey-milk-tea-1", "ro-tea-baklava-1", "ro-tea-baklava-2", "ro-turkish-coffee-1", "ro-vanilla-shake-1"]);
+export const CLOSER = new Set(["ro-apple-cake-1", "ro-apple-paradise-1", "ro-apple-paradise-2", "ro-blueberry-marshmallow-shake-1", "ro-calm-1", "ro-caramel-macchiato-1", "ro-chocolate-cake-1", "ro-chocolate-shake-1", "ro-cortado-1", "ro-dark-chocolate-1", "ro-double-chocolate-cookie-1", "ro-double-chocolate-cookie-2", "ro-espresso-1", "ro-hot-chocolate-1", "ro-hot-lotus-1", "ro-hot-pistachio-1", "ro-iced-caramel-1", "ro-latte-1", "ro-latte-2", "ro-mango-shake-1", "ro-mango-smoothie-1", "ro-new-york-cookie-1", "ro-nutella-shake-1", "ro-persian-tea-glass-1", "ro-pistachio-shake-1", "ro-saffron-honey-milk-tea-1", "ro-strawberry-shake-1", "ro-tea-baklava-1", "ro-tea-baklava-2", "ro-turkish-coffee-1", "ro-vanilla-shake-1"]);
 export const CARD_WIDTHS = {
   "aeropress_0": [480, 675],
   "affogato_1": [405],
@@ -71,6 +71,7 @@ export const CARD_WIDTHS = {
   "ro-apple-cake-1": [480, 720, 1080],
   "ro-apple-paradise-1": [480, 720, 1080],
   "ro-apple-paradise-2": [480, 720, 1080],
+  "ro-blueberry-marshmallow-shake-1": [480, 720, 1080],
   "ro-calm-1": [480, 720, 1080],
   "ro-caramel-macchiato-1": [480, 720, 1080],
   "ro-chocolate-cake-1": [480, 720, 1080],
@@ -87,10 +88,14 @@ export const CARD_WIDTHS = {
   "ro-iced-caramel-1": [480, 720, 1080],
   "ro-latte-1": [480, 720, 1080],
   "ro-latte-2": [480, 720, 1080],
+  "ro-mango-shake-1": [480, 720, 1080],
   "ro-mango-smoothie-1": [480, 720, 1080],
   "ro-new-york-cookie-1": [480, 720, 1080],
   "ro-nutella-shake-1": [480, 720, 1080],
+  "ro-persian-tea-glass-1": [480, 720, 1080],
+  "ro-pistachio-shake-1": [480, 720, 1080],
   "ro-saffron-honey-milk-tea-1": [480, 720, 1080],
+  "ro-strawberry-shake-1": [480, 720, 1080],
   "ro-tea-baklava-1": [480, 720, 1080],
   "ro-tea-baklava-2": [480, 720, 1080],
   "ro-turkish-coffee-1": [480, 720, 1080],
